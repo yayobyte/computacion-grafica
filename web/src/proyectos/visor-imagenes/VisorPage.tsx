@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import { BarraMenu, Boton, Campo, Casilla, Linea, Pestanas } from "../../sketch/componentes";
 import { Trazo } from "../../sketch/Trazo";
 import { aImageData } from "./engine/imagen";
@@ -111,10 +110,6 @@ export function VisorPage() {
 
   return (
     <div className="visor-pagina">
-      <Link to="/" className="volver">
-        ← Proyectos
-      </Link>
-
       <div className="sk-ventana visor-ventana">
         <Trazo relleno="var(--superficie)" estiloRelleno="solid" />
 

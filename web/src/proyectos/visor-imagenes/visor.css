@@ -8,11 +8,6 @@
   gap: 12px;
 }
 
-.volver {
-  justify-self: start;
-  text-decoration: none;
-}
-
 .visor-ventana {
   display: grid;
   grid-template-rows: auto auto auto auto auto 1fr auto;
